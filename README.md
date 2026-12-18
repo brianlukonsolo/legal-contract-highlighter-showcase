@@ -10,6 +10,41 @@
 
 **[🌐 https://brianlukonsolo.github.io/legal-contract-highlighter-showcase/](https://brianlukonsolo.github.io/legal-contract-highlighter-showcase/)**
 
+<!-- project-demo:start -->
+## 🎬 30-second recorded demo
+
+
+<!-- source-stats:start -->
+📏 **213,714 source lines of code** · **Languages:** Python, JavaScript, CSS, HCL, YAML, Shell, PowerShell, Dockerfile, HTML, Makefile, Lua.
+
+<details>
+<summary>Exact source lines by language</summary>
+
+| Language | Source lines |
+| --- | ---: |
+| Python | 133,471 |
+| JavaScript | 46,852 |
+| CSS | 17,805 |
+| HCL | 6,197 |
+| YAML | 5,266 |
+| Shell | 2,658 |
+| PowerShell | 835 |
+| Dockerfile | 329 |
+| HTML | 161 |
+| Makefile | 94 |
+| Lua | 46 |
+| **Total** | **213,714** |
+
+</details>
+
+<sub>First-party source + tests; scc 4.1.0; excludes blank/comment, vendor, generated, docs and data Counted 18 Dec 2026.</sub>
+<!-- source-stats:end -->
+
+<p align="center"><img src="docs/site/demo.gif" width="840" alt="Legal Contract Highlighter — 30-second recorded demonstration"></p>
+
+Legal Contract Highlighter NDA review: findings linked to their clauses. Recorded application footage with a fictional contract.
+<!-- project-demo:end -->
+
 ## 🖍️ Every highlight. Back to the source.
 
 AI-assisted contract review with source-linked highlights, document questions and deliberate human checkpoints. Move from a finding to its supporting passage, review proposed drafting, and keep the approval decision with a person.
@@ -20,11 +55,6 @@ AI-assisted contract review with source-linked highlights, document questions an
 - 📤 Export highlighted passages with a structured review appendix.
 - 🔐 Use governed tools within a licensed, self-hosted workspace.
 
-## 🎞️ Showcase preview
-
-![Recorded scroll through the Legal Contract Highlighter public showcase](docs/site/preview.gif)
-
-*A recording of the public showcase, not the running private application. The embedded export is an actual capture of a synthetic test contract.*
 
 ## 👤 Project and ownership
 
